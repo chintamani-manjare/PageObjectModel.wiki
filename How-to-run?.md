@@ -1,0 +1,1 @@
+To run right click on demo.xml file in eclipse and run it as testNG suit.
